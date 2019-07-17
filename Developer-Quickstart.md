@@ -25,4 +25,38 @@
   Ask in discord for a code review (or ping an appropriate developer with a PM) to get prompt service.
   Otherwise just open a PR & wait for comments.
 
+### Local Environment Setup
 
+Factom binaries
+
+https://github.com/FactomProject/distribution/releases
+
+
+```bash
+# In first terminal
+factomd --count=5 --net=alot+ --blktime=120 --enablenet=false --network=LOCAL # change blktime to whatever suits
+
+# Second Terminal
+factom-walletd
+
+# Third Terminal
+fa='factom-cli importaddress Fs3E9gV6DXsYzf7Fqx1fVBQPQXV695eP3k5XbmHEZVRLkMdD9qCK'
+ec='factom-cli newecaddress'
+factom-cli listaddresses # Verify addresses
+factom-cli buyec $fa $ec 100000
+factom-cli balance $ec # Verify Balance
+
+# Fork Repo on github, clone your fork
+git clone https://github.com/<USER>/pegnet
+
+# Add main pegnet repo as a remote to keep in sync
+cd pegnet
+git remote add upstream https://github.com/pegnet/pegnet
+
+git pull upstream develop
+
+# Initialize the pegnet chain
+cd initialization
+go build
+./initialization
+```
