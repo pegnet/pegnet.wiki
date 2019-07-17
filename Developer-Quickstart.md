@@ -25,7 +25,7 @@
   Ask in discord for a code review (or ping an appropriate developer with a PM) to get prompt service.
   Otherwise just open a PR & wait for comments.
 
-### Local Environment Setup
+## Local Environment Setup
 
 Factom binaries
 
