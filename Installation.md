@@ -1,7 +1,3 @@
-| Previous | Begining | Next |
-|:----------:|:----:|:-----:|
-|          |   [Mining](./Mining)   |  [Aquire Entry Credits](./Acquire-Entry-Credits)    |
-
 # Installation
 To setup a miner, we will need the following programs:
 - factomd
@@ -32,3 +28,9 @@ https://localhost:8090 will have a control panel to watch your syncing status. Y
 # Compiling from Source?
 
 All the programs are GoLang, and either have a go.mod or glide.lock file for dependency management. GoLang installation using Go Modules only requires a `go build`. 
+
+
+***
+| Previous | Begining | Next |
+|:----------:|:----:|:-----:|
+|          |   [Mining](./Mining)   |  [Aquire Entry Credits](./Acquire-Entry-Credits)    |
