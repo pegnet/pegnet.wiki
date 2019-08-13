@@ -1,5 +1,5 @@
 # Acquiring Entry Credits
-The pegnet miner will be submitting entries into the Factom blockchain. These entries cost Entry Credits ([What's an Entry Credit?](https://docs.factomprotocol.org/protocol-overview-2#2-token-system)), which can be acquired by burning FCT or purchasing them from someone else such as https://ec.de-facto.pro/.
+The pegnet miner will be submitting entries into the Factom blockchain. These entries cost Entry Credits ([What's an Entry Credit?](https://docs.factomprotocol.org/protocol-overview-2#2-token-system)), which can be acquired by burning FCT or purchasing them from someone else such as https://ec.de-facto.pro/. A note about entry credits is that they are non transferable, meaning once an EC address owns them, they cannot be traded or exchanged for anything. They can only be used. 1 EC == $0.001
 
 To either burn or buy them, we will need an entry credit address. So let's start by running the wallet that we downloaded earlier.
 ```
@@ -32,8 +32,7 @@ To get FCT, you must purchase them, probably through an exchange. An exchange do
 
 Through any of these options, you must withdraw FCT to an address you own, then convert those FCT to EC via a transaction. 
 
-## Buy ECs through a store
+## Option 2: Buy ECs through a store
 
 https://ec.de-facto.pro/ is a store hosted by De Facto, an [authority node operator](https://factomize.com/how-to-apply-to-be-a-factom-authority-node-operator/). There you can provide an EC address and they will fund it for you, allowing you to pay with conventional means.
-
 
