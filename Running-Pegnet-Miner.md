@@ -23,7 +23,7 @@ Every miner is a price oracle, meaning we have to configure our miner to talk to
 
 You can turn on and off datasources with a `1` for on and a `0` for off. You will need at least 1 datasource per category (currency, crypto, and commodity). If you are missing one, your miner will make no rewards.
 
-__An overhaul of this configuration is currently in the develop branch to give more feedback and assistance configuring this__
+_An overhaul of this configuration is currently in the develop branch to give more feedback and assistance configuring this_
 
 ## Configuration placment
 The pegnet miner will look at `$HOME/.pegnet/defaultconfig.ini` for the config by default.
