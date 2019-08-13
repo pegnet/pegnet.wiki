@@ -108,3 +108,10 @@ Performance Response Example
     "error": null
 }
 ```
+
+
+***
+
+| Previous | Begining | Next |
+|:----------:|:----:|:-----:|
+|[Running Pegnet Miner](./Running-Pegnet-Miner) | [Mining](./Mining) |  |
