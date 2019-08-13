@@ -1,4 +1,4 @@
   * [Home](./Home)
-  * [Developer Quickstart](./Developer%3AQuickstart)
+  * [Developer Quickstart](./Developer-Quickstart)
   * [FAQ](./FAQ)
   * [Mining](./Mining)
