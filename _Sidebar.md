@@ -5,3 +5,4 @@
      * [Installation](./Installation)
      * [Acquire Entry Credits](./Acquire-Entry-Credits)
      * [Running Pegnet Miner](Running-Pegnet-Miner)
+     * [Miner Performance](Miner-Performance)
