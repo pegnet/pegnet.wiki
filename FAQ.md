@@ -1,5 +1,3 @@
-# PegNet FAQ
-
 ### Is there a PegNet whitepaper?
 
 [White Paper](https://docs.google.com/document/d/1yv1UaOXjJLEYOvPUT_a8RowRqPX_ofBTJuPHmq6mQGQ/edit?usp=sharing)
