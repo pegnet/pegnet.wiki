@@ -45,6 +45,8 @@ The miner will begin at the start of the next block (if the block just started, 
 
 If you wish to check up on your performance, you can do so! Explained in [Miner Performance](./Miner-Performance)
 
+***
+
 | Previous | Begining | Next |
 |:----------:|:----:|:-----:|
 |[Acquire Entry Credits](./Acquire-Entry-Credits) | [Mining](./Mining) |  [Miner Performance](./Miner-Performance) |
