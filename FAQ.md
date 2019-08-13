@@ -84,7 +84,7 @@ Via arbitrage. For example, on an exchange, if pUSD dropped to $0.95, then it co
 
 ### How do I start mining?
 
-See the [mining documentation](https://docs.google.com/document/d/1MVK-iR3V6S7IWNAITxaU5EWAPU41kP-Jnm35Cse9-Vc/).
+See the [mining documentation](./Mining).
 
 ### I want to hold pBTC, pFCT, and pGold. Will I need three separate addresses?
 
