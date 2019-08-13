@@ -2,3 +2,6 @@
   * [Developer Quickstart](./Developer-Quickstart)
   * [FAQ](./FAQ)
   * [Mining](./Mining)
+     * [Installation](./Installation)
+     * [Acquire Entry Credits](./Acquire-Entry-Credits)
+     * [Running Pegnet Miner](Running-Pegnet-Miner)
