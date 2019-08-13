@@ -1,3 +1,5 @@
+### Requires
+ - Synced factomd access
 # Acquiring Entry Credits
 The pegnet miner will be submitting entries into the Factom blockchain. These entries cost Entry Credits ([What's an Entry Credit?](https://docs.factomprotocol.org/protocol-overview-2#2-token-system)), which can be acquired by burning FCT or purchasing them from someone else such as https://ec.de-facto.pro/. A note about entry credits is that they are non transferable, meaning once an EC address owns them, they cannot be traded or exchanged for anything. They can only be used. 1 EC == $0.001
 
