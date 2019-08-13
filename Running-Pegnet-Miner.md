@@ -18,4 +18,28 @@ We can use this as a base, and copy it to our local directory.
 
 ### Configuring the Oracle
 
-Every miner is a price oracle, meaning we have to configure our miner to talk to external sources, and place them on chain. All sources that require an apikey will have a config line with something like `DATASOURCEKEY=CHANGEME`. If you are going to use these sources, 
+Every miner is a price oracle, meaning we have to configure our miner to talk to external sources, and place them on chain. All sources that require an apikey will have a config line with something like `DATASOURCEKEY=CHANGEME`. If you are going to use these sources, you will need to get the API key for those sources. 
+
+You can turn on and off datasources with a `1` for on and a `0` for off. You will need at least 1 datasource per category (currency, crypto, and commodity). If you are missing one, your miner will make no rewards.
+
+__An overhaul of this configuration is currently in the develop branch to give more feedback and assistance configuring this__
+
+## Configuration placment
+The pegnet miner will look at `$HOME/.pegnet/defaultconfig.ini` for the config by default.
+
+# Running the pegnet miner
+Once you have factomd, factom-walletd, and the config file setup, we can run the miner... just about
+
+There is a few final configuration options you can decide. (these can also be set in the config)
+- `--miners` is the number of mining threads to run. To maximize your hashrate, set this to your number of cores
+- `--top` is the number of records per block to write to the blockchain. `3` is default at 3 EC per block or ~432EC per day 
+
+Ok, now we can run the miner
+
+```
+pegnet --miners 1 --top 3 --config defaultconfig.ini
+```
+
+The miner will begin at the start of the next block (if the block just started, we will have to wait 10mins). The miner will run for the duration of a block, and submit it's records at the end of the block. Once your miner is running, you can sit back, and enjoy the rewards.
+
+If you wish to check up on your performance, you can do so! Explained in [Mining Performance](/Mining-Performance)
