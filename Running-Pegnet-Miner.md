@@ -13,7 +13,8 @@ We can use this as a base, and copy it to our local directory.
 
 - The first thing we want to change is the `ECAddress`. This is the EC address in our wallet, so you must change the ec address to the one you have funded earlier.
 - If you want to earn your mining rewards, we need an FCT address to gather our rewarded PNT. Place that in the `FCTAddress` and `CoinbaseAddress`. If you don't wish to earn the PNT for mining, and are just doing it out of the kindness of your heart, I'm sure you can find someone's FCT address to donate your rewards too.
-- `IdentityChain` is a field you can set to any alphanumeric string (no spaces!) that will help you identify your miner among the rest. This field will mostly like be an identity in the future, but for now set it to something unique for each machine that you have mining.
+  - If you want to make a new fct address for this, you can do so in your wallet.
+- `IdentityChain` is a field you can set to any alphanumeric string (no spaces!) that will help you identify your miner among the rest. This field will mostly like be an identity in the future, but for now set it to something unique for each machine that you have mining. Be advised that this information is published to the blockchain. Avoid using any personally identifiable information or anything else you might want to keep to yourself.
 -The `[Oracle]` section will be broken out of this list for a more thorough explanation.
 
 ### Configuring the Oracle
