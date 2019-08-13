@@ -43,4 +43,4 @@ pegnet --miners 1 --top 3 --config defaultconfig.ini
 
 The miner will begin at the start of the next block (if the block just started, we will have to wait 10mins). The miner will run for the duration of a block, and submit it's records at the end of the block. Once your miner is running, you can sit back, and enjoy the rewards.
 
-If you wish to check up on your performance, you can do so! Explained in [Mining Performance](./Mining-Performance)
+If you wish to check up on your performance, you can do so! Explained in [Miner Performance](./Miner-Performance)
