@@ -38,3 +38,7 @@ Through any of these options, you must withdraw FCT to an address you own, then 
 
 https://ec.de-facto.pro/ is a store hosted by De Facto, an [authority node operator](https://factomize.com/how-to-apply-to-be-a-factom-authority-node-operator/). There you can provide an EC address and they will fund it for you, allowing you to pay with conventional means.
 
+***
+| Previous | Begining | Next |
+|:----------:|:----:|:-----:|
+|          |   [Mining](./Mining)   |  [Running Pegnet Miner](./Running-Pegnet-Miner)    |
