@@ -41,4 +41,4 @@ https://ec.de-facto.pro/ is a store hosted by De Facto, an [authority node opera
 ***
 | Previous | Begining | Next |
 |:----------:|:----:|:-----:|
-|          |   [Mining](./Mining)   |  [Running Pegnet Miner](./Running-Pegnet-Miner)    |
+|[Installation](./Installation) | [Mining](./Mining) |  [Running Pegnet Miner](./Running-Pegnet-Miner) |
