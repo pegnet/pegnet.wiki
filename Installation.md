@@ -1,6 +1,6 @@
 | Previous | Begining | Next |
-|----------|:----:|-----:|
-|          |   [Mining](./Mining)   |  [Aquire Entry Credits](./Aquire-Entry-Credits)    |
+|:----------:|:----:|:-----:|
+|          |   [Mining](./Mining)   |  [Aquire Entry Credits](./Acquire-Entry-Credits)    |
 
 # Installation
 To setup a miner, we will need the following programs:
