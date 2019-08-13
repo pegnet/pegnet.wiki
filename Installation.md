@@ -15,6 +15,16 @@ The pegnet miner can be downloaded from the latest tagged release on this reposi
 
 Make sure you know where all these binaries are (it is recommended to keep them all together, or place them in your `PATH`). You will need to execute these to setup mining.
 
+# Running factomd
+
+A running factomd is required to run the miner, and factomd will take some time to sync to mainnet (see https://explorer.factom.com for the current block height). To start syncing, run the `factomd` binary that was downloaded: (assuming you are in the same directory).
+
+```
+./factomd
+```
+
+https://localhost:8090 will have a control panel to watch your syncing status. You can continue to setup the miner as this syncs.
+
 # Compiling from Source?
 
 All the programs are GoLang, and either have a go.mod or glide.lock file for dependency management. GoLang installation using Go Modules only requires a `go build`. 
