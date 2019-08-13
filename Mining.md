@@ -8,7 +8,7 @@ If you have any questions or want to stay up to date on the latest PegNet discus
 
 ## How does Mining Work?
 
-The mining process itself is simple and doesn't take place in the usual method. In this case, you'll be publishing a set of Factom Chains with a very specific payload of data. Each chain will represent the prices of the PegNet assets as you found them using your chosen discovery method. After each block is published, all of the entries within it will be analyzed by the miners and the reward will go to the miners that have given the most authoritative answers.
+The miners in the PegNet network act as oracles for the pricing data of the PegNet assets. Miners are responsible for fetching the latest pricing data, and reporting the prices to the Factom Blockchain. Their prices will be submitted in a specific oracle chain on the Factom Blockchain. After each block is published, all of the entries within it will be analyzed by the miners and the reward will go to the miners that have given the most authoritative answers.
 
 This authority comes from two sources. First, the answer must have sufficient cryptographic hashing power to be within the top fifty responses. This is done by hashing the data in order to get the highest hash. The hashing algorithm employed by PegNet is designed to be RAM access bound. CPU or GPU hardware has less of an impact on the overall performance of the hashing challenge.
 
