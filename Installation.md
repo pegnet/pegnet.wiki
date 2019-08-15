@@ -23,7 +23,7 @@ A running factomd is required to run the miner, and factomd will take some time 
 ./factomd
 ```
 
-https://localhost:8090 will have a control panel to watch your syncing status. You can continue to setup the miner as this syncs.
+http://localhost:8090 will have a control panel to watch your syncing status. You can continue to setup the miner as this syncs.
 
 # Compiling from Source?
 
