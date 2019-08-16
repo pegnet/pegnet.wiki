@@ -1,6 +1,17 @@
 ## Performance Reporting
 
-PegNet has a few options that will allow you to track the performance of your miner in comparison to the rest of the community. To check your performance, you can use the performance command.
+PegNet has a few options that will allow you to track the performance of your miner in comparison to the rest of the community. The simple way is to check the PNT balance of your FCT address in your config file.
+
+```
+$ pegnet balance PNT FA2wKxq35SxuS6r9fprkYC8MmxNxCNLvhV92dNFF1AV6MquDZA5q
+{"result":{"balance":5500000000000},"error":null}
+```
+
+Note the balance is in the smallest unit of PNT. Just like bitcoin, 1 PNT is subdivisible down to 1e-8. So in the above result, the PNT balance is `55,000 PNT`. If you continuously check this, every placement in the top 10 will add `PNT` to your balance.
+
+
+## Detailed Performance
+To check your detailed performance, you can use the performance command.
 
 ```bash
 pegnet performance IDENTITY --start 0
