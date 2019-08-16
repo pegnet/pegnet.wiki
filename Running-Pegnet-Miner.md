@@ -45,6 +45,12 @@ The miner will begin at the start of the next block (if the block just started, 
 
 If you wish to check up on your performance, you can do so! Explained in [Miner Performance](./Miner-Performance)
 
+## Running multiple miners?
+
+You might want to check out the `netcoordinator` and `netminer`. This is a new feature that enables multiple miners to all be directed at the same coordinator. Meaning only 1 machine needs access to factomd and the internet, and the other miners will solely talk to the coordinator.
+
+The docs for that can be found here: https://github.com/pegnet/pegnet/blob/master/networkMiner/README.md
+
 ***
 
 | Previous | Begining | Next |
