@@ -4,5 +4,6 @@
      * [Installation](./Installation)
      * [Acquire Entry Credits](./Acquire-Entry-Credits)
      * [Running Pegnet Miner](./Running-Pegnet-Miner)
+       * [Configuring Your DataSources](./Configuring-Your-DataSources)
      * [Miner Performance](./Miner-Performance)
  * [Developer Quickstart](./Developer-Quickstart)
