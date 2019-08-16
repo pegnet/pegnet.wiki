@@ -21,9 +21,9 @@ We can use this as a base and copy it to our local directory.
 
 Every miner is a price oracle, meaning we have to configure our miner to talk to external sources and place them on-chain. All sources that require an apikey will have a config line with something like `DATASOURCEKEY=CHANGEME`. If you are going to use these sources, you will need to get the API key for those sources. 
 
-You can turn on and off datasources with a `1` for on and a `0` for off. You will need at least 1 datasource per category (currency, crypto, and commodity). If you are missing one, your miner will make no rewards.
+This configuration step has it's own page [here](./Configuring-Your-DataSources). There is quite a bit of content, so we moved it to it's own page.
 
-_An overhaul of this configuration is currently in the develop branch to give more feedback and assistance configuring this_
+**You must have this properly configured. Don't just skip this step**
 
 ## Configuration placement
 The pegnet miner will look at `$HOME/.pegnet/defaultconfig.ini` for the config by default.
