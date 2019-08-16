@@ -61,40 +61,41 @@ Our miner would request prices from `CoinMarketCap`, and if the api call failed,
 ```
 $ pegnet datasources --config defaultconfig.ini
 Data sources in priority order
-	FixedUSD:0, 1Forge:1, FreeForexAPI:2, CoinCap:3, Kitco:10
+	FixedUSD:0, AlternativeMe:1, FreeForexAPI:3, OpenExchangeRates:9
 
 Assets and their data source order. The order left to right is the fallback order.
-	 USD (2) : FixedUSD -> FreeForexAPI
-	 EUR (2) : 1Forge -> FreeForexAPI
-	 JPY (2) : 1Forge -> FreeForexAPI
-	 GBP (2) : 1Forge -> FreeForexAPI
-	 CAD (2) : 1Forge -> FreeForexAPI
-	 CHF (2) : 1Forge -> FreeForexAPI
-	 INR (1) : FreeForexAPI
-	 SGD (2) : 1Forge -> FreeForexAPI
-	 CNY (1) : FreeForexAPI
-	 HKD (2) : 1Forge -> FreeForexAPI
-	 KRW (1) : FreeForexAPI
-	 BRL (1) : FreeForexAPI
-	 PHP (1) : FreeForexAPI
-	 MXN (2) : 1Forge -> FreeForexAPI
-	 XAU (3) : 1Forge -> FreeForexAPI -> Kitco
-	 XAG (3) : 1Forge -> FreeForexAPI -> Kitco
-	 XPD (1) : Kitco
-	 XPT (1) : Kitco
-	 XBT (2) : 1Forge -> CoinCap
-	 ETH (2) : 1Forge -> CoinCap
-	 LTC (2) : 1Forge -> CoinCap
-	 RVN (1) : CoinCap
-	 XBC (2) : 1Forge -> CoinCap
-	 FCT (1) : CoinCap
-	 BNB (1) : CoinCap
-	 XLM (1) : CoinCap
-	 ADA (1) : CoinCap
-	 XMR (1) : CoinCap
-	DASH (2) : 1Forge -> CoinCap
-	 ZEC (1) : CoinCap
-	 DCR (1) : CoinCap
+	 USD (3) : FixedUSD -> FreeForexAPI -> OpenExchangeRates
+	 EUR (2) : FreeForexAPI -> OpenExchangeRates
+	 JPY (2) : FreeForexAPI -> OpenExchangeRates
+	 GBP (2) : FreeForexAPI -> OpenExchangeRates
+	 CAD (2) : FreeForexAPI -> OpenExchangeRates
+	 CHF (2) : FreeForexAPI -> OpenExchangeRates
+	 INR (2) : FreeForexAPI -> OpenExchangeRates
+	 SGD (2) : FreeForexAPI -> OpenExchangeRates
+	 CNY (2) : FreeForexAPI -> OpenExchangeRates
+	 HKD (2) : FreeForexAPI -> OpenExchangeRates
+	 KRW (2) : FreeForexAPI -> OpenExchangeRates
+	 BRL (2) : FreeForexAPI -> OpenExchangeRates
+	 PHP (2) : FreeForexAPI -> OpenExchangeRates
+	 MXN (2) : FreeForexAPI -> OpenExchangeRates
+	 XAU (2) : FreeForexAPI -> OpenExchangeRates
+	 XAG (2) : FreeForexAPI -> OpenExchangeRates
+	 XPD (1) : OpenExchangeRates
+	 XPT (1) : OpenExchangeRates
+	 XBT (2) : AlternativeMe -> OpenExchangeRates
+	 ETH (1) : AlternativeMe
+	 LTC (1) : AlternativeMe
+	 RVN (1) : AlternativeMe
+	 XBC (1) : AlternativeMe
+	 FCT (1) : AlternativeMe
+	 BNB (1) : AlternativeMe
+	 XLM (1) : AlternativeMe
+	 ADA (1) : AlternativeMe
+	 XMR (1) : AlternativeMe
+	DASH (1) : AlternativeMe
+	 ZEC (1) : AlternativeMe
+	 DCR (1) : AlternativeMe
+
 ```
 
 If for some reason we are missing a datasource for some assets, you will see this:
