@@ -25,7 +25,7 @@ This configuration step has it's own page [here](./Configuring-Your-DataSources)
 
 **You must have this properly configured. Don't just skip this step**
 
-## My miner hasn't submitted any records!
+### My miner hasn't submitted any records!
 
 There is a config option, `SubmissionCutOff=200`, that will save you money by not submitting oprs if they do not have a chance of winning the rewards. This is configurable, and you can see how it works [here](https://github.com/pegnet/pegnet/blob/develop/utilities/simulate/DifficultyTarget.md). If you want to always submit your oprs, you can set it to `-1` to disable it. It is recommended to keep it on, as it will save you money, and the option defaults to `200`, which is a pretty safe bet. The miner will submit any record it believes it has a chance of getting into the top 200. Setting this too low to 50 can result in fewer rewards, as the hashrate of the network could fluctuate. The miner is making estimations, so it is good to leave margin for error.
 
