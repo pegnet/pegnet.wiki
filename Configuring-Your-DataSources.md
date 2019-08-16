@@ -26,20 +26,25 @@ The oracle section of the config file will look somthing like this:
   # This is not a website, this is a hardcoded '1'. Don't change this
   FixedUSD=0
 
+  # ----------------
   # Paid Sources
   APILayer=-1
-  1Forge=1
+  1Forge=-1
 
+  # ----------------
   # Free sources, signup required
   CoinMarketCap=-1
+  #   Hourly data for the commodities
+  OpenExchangeRates=9
 
-  # Free sources, no signup required
-  FreeForexAPI=2
-  CoinCap=3
+  # ----------------
+  #  Free sources, no signup required
+  FreeForexAPI=3
+  AlternativeMe=1
+  CoinCap=-1
 
-
-  # Web scraping, rank it low
-  Kitco=10
+  #   Web scraping, rank it low
+  Kitco=-1
 ```
 
 The `[Oracle]` section includes all the configuration needed for the data sources, such as API keys. Some of these data sources are paid, some are free but require signups, and some are free. The most dependable data sources are the paid options, and this will grow in importance when conversions are release in pM2. If you are using a source that requires a key, you can place it in the `CHANGEME` spot.
