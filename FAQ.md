@@ -1,6 +1,6 @@
 ### Is there a PegNet whitepaper?
 
-[Yes](https://docs.google.com/document/d/1yv1UaOXjJLEYOvPUT_a8RowRqPX_ofBTJuPHmq6mQGQ/edit?usp=sharing).
+[Yes](https://github.com/pegnet/pegnet/wiki/Mining).
 
 ### What is PegNet?
 
