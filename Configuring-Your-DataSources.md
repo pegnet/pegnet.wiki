@@ -1,3 +1,7 @@
+## Disclaimer
+
+As a pegnet miner you are solely responsible for compliance with the applicable terms of service of any data sources used in connection with the pegnet network. It is your obligation to comply with ToS and applicable laws.
+
 # Configuring DataSources
 
 Since all miners are oracles for the pegnet network, the miner software needs to make calls to external data sources in order to form it's oracle price records. The datasources that the codebase supports is expanding all the time, and if you want to include a new data source please raise an issue in the github repo.
