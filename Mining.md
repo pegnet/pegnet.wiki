@@ -26,6 +26,31 @@ The PegNet provides a static 5000 PNT reward with every block. This award will g
 - 2nd - 600 PNT
 - 3-10 - 450 PNT
 
+## Hardware Requirments
+
+### PegNet Miner
+Mining on the PegNet has minimal requirements in order to support a large and diversified community of miners. It can easily run on a Raspberry Pi so long as it is equipped with enough RAM.
+
+**Minimum Requirements**
+- Any 32bit CPU
+- 4GB RAM
+
+### Factom Federation
+PegNet mining requires access to a fully synced factomd node. To satisfy this requirement, you can either connect to a remote node or run your own factomd node in conjunction with your miner. 
+
+If the machine you’re using for PegNet mining has enough power, you can use a single machine to run both. If you are running on relatively weak hardware such as a Raspberry Pi, you may be required to run the Factom Federation software on a separate device.
+
+**Minimum Requirements**
+- Any 32bit CPU
+- 4GB RAM
+- 100GB HDD
+
+**Ideal Requirements**
+- 64bit 4 core CPU
+- 8GB RAM
+- 100GB SSD
+
+
 ## Quick Start Guide
 
 To quickly setup factomd, you will need to:
