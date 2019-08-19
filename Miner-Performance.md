@@ -113,7 +113,7 @@ Performance Response Example
             "count": 91,
             "sum": 760
         },
-        "rewards": 30000,
+        "rewards": 3000000000000,
         "submissions": 91
     },
     "error": null
