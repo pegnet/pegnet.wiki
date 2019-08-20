@@ -25,6 +25,8 @@ A running factomd is required to run the miner, and factomd will take some time 
 
 http://localhost:8090 will have a control panel to watch your syncing status. You can continue to setup the miner as this syncs.
 
+If you wish to speed up syncing, you can use the bootstrap file located here:https://www.pegged.network/#factom-bootstrap
+
 # Compiling from Source?
 
 All the programs are GoLang, and either have a go.mod or glide.lock file for dependency management. GoLang installation using Go Modules only requires a `go build`. 
