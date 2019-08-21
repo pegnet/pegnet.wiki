@@ -6,4 +6,5 @@
      * [Running Pegnet Miner](./Running-Pegnet-Miner)
        * [Configuring Your DataSources](./Configuring-Your-DataSources)
      * [Miner Performance](./Miner-Performance)
+     * [Hardware Benchmarks](./Benchmarks)
  * [Developer Quickstart](./Developer-Quickstart)
