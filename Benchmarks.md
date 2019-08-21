@@ -1,5 +1,5 @@
 # Pegnet Mining Hardware Hashrates
-These are hashrates reported by community members for various pieces of hardware.
+These are hashrates reported by community members for various pieces of hardware. If your machine is not listed, or just want to verify, you can use this benchmarking tool: https://github.com/WhoSoup/lxrhash-benchmark
 
 ## Physical Hardware
 | Hardware                                         | Miner Threads | Hashes Total (All Threads) | Date      | Details                                                         | Cost     |
