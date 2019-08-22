@@ -13,7 +13,7 @@ The first 3 can be downloaded from here: https://github.com/FactomProject/distri
 
 The pegnet miner can be downloaded from the latest tagged release on this repository. Located here: https://github.com/pegnet/pegnet/releases
 
-Make sure you know where all these binaries are (it is recommended to keep them all together, or place them in your `PATH`). You will need to execute these to setup mining.
+Make sure you know where all these binaries are (it is recommended to keep them all together, or place them in your `PATH`). You will need to execute these to setup mining. If you are having issues executing the binaries, it could be lacking execute permission. To fix this, `chmod +x pegnet_os_arch` where `os_arch` is your binary name.
 
 # Running factomd
 
