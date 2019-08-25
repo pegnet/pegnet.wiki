@@ -1,6 +1,6 @@
 ## What is PegNet mining?
 
-The PegNet is a decentralized currency exchange. Prices are reported by the PegNet mining community and, with their help, users are able to buy and sell currencies peer-to-peer. PegNet runs on the Factom blockchain. As such, it relies on factom Entry Credits in order to perform the mining action. It also requires access to APIs that will allow you to request real-time exchange rate data.
+The PegNet is a decentralized currency exchange. Prices are reported by the PegNet mining community and, with their help, users are able to buy and sell currencies peer-to-peer. PegNet runs on the Factom blockchain. As such, it relies on Factom Entry Credits in order to perform the mining action. It also requires access to APIs that will allow you to request real-time exchange rate data.
 
 For more information, you can check out the PegNet [FAQ](https://github.com/pegnet/pegnet/wiki/FAQ).
 
@@ -16,15 +16,15 @@ Once the top fifty answers have been determined, a second selection process take
 
 ## The OPR
 
-Each entry that is published as part of the mining process must contain the Oracle Price Record. This allows the miners to give the PegNet network real-time price information. The OPR includes the full list of the PegNet assets as well as their current price in PNT. The full list of these currencies will be placed into an asset entry that is added to the oracle chain.
+Each entry that is published as part of the mining process must contain the Oracle Price Record. This allows the miners to give the PegNet network real-time price information. The OPR includes the full list of the PegNet assets as well as their current price in PEG. The full list of these currencies will be placed into an asset entry that is added to the oracle chain.
 
 ## Mining Awards
 
-The PegNet provides a static 5000 PNT reward with every block. This award will go to the top ten miners that survive the winnowing process described earlier. Within this group, the majority of the 5000 PNT will go to the answers that are found to be closest to the median prices.
+The PegNet provides a static 5000 PEG reward with every block. This award will go to the top ten miners that survive the winnowing process described earlier. Within this group, the majority of the 5000 PEG will go to the answers that are found to be closest to the median prices.
 
-- 1st - 800 PNT
-- 2nd - 600 PNT
-- 3-10 - 450 PNT
+- 1st - 800 PEG
+- 2nd - 600 PEG
+- 3-10 - 450 PEG
 
 ## Hardware Requirments
 
