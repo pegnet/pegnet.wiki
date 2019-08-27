@@ -57,7 +57,7 @@ The current proposed set includes:
 
 | Currencies       | Precious Metals | Cryptocurrencies       |
 | ---------------- | --------------- | ---------------------- |
-| US Dollar        | Gold            | PNT (The PegNet Token) |
+| US Dollar        | Gold            | PEG (The PegNet Token) |
 | Euro             | Silver          | Bitcoin                |
 | Japanese Yen     | Platinum        | Ethereum               |
 | British Pound    | Palladium       | Dash                   |
@@ -77,12 +77,12 @@ The current proposed set includes:
 </p>
 </details>
 
-### What is PNT?
+### What is PEG?
 
 <details><summary>View Answer (click here)</summary>
 <p>
 
-Peg Network Token (PNT) is the PegNet token that summarizes the value of the set of pegged tokens in the market. The market value of all the pegged assets, divided by the number of existing PNT is used to set the value of PNT prior to exchanges establishing a market price. PNT can be converted into any pegged asset and any pegged asset can be converted into PNT. For example, if the value of one PNT is \$2.00 you could convert it into two pUSD.
+Peg Network Token (PEG) is the PegNet token that summarizes the value of the set of pegged tokens in the market. The market value of all the pegged assets, divided by the number of existing PEG is used to set the value of PEG prior to exchanges establishing a market price. PEG can be converted into any pegged asset and any pegged asset can be converted into PEG. For example, if the value of one PEG is \$2.00 you could convert it into two pUSD.
 
 Conversion involves burning the asset you are contributing and issuing the asset that you want. This is done in the context of the prices in USD for the assets involved, as determined by the market price.
 
@@ -104,7 +104,7 @@ External oracles are used. In fact, that data is what the miners “mine”. Any
 <details><summary>View Answer (click here)</summary>
 <p>
 
-Outside of exchange listings, the two onramps into the PegNet are mining PNT and burning FCT (the token of the Factom Protocol) for pFCT. PNT (Peg Network Token) is the PegNet token that summarizes the value of the set of pegged tokens in the market. The market value of all the pegged assets divided by the number of existing PNT is used to set the value of PNT until exchanges set its value. PNT can be burned into any pegged asset. For example, if the value of one PNT is \$2.00 you could burn it into two pUSD (the pegged token for US Dollars). Burning that PNT would reduce the supply of PNT and increase the total value of pegged assets thus increasing the value of remaining PNT. If you burn 100 FCT it creates 100 pFCT. You may then convert the 100 pFCT to pUSD or pBTC or any other asset at the oracle defined market price. When you convert to a new token, the old token is burned (destroyed). Any pegged token may also be burned into PNT.
+Outside of exchange listings, the two onramps into the PegNet are mining PEG and burning FCT (the token of the Factom Protocol) for pFCT. PEG (Peg Network Token) is the PegNet token that summarizes the value of the set of pegged tokens in the market. The market value of all the pegged assets divided by the number of existing PEG is used to set the value of PEG until exchanges set its value. PEG can be burned into any pegged asset. For example, if the value of one PEG is \$2.00 you could burn it into two pUSD (the pegged token for US Dollars). Burning that PEG would reduce the supply of PEG and increase the total value of pegged assets thus increasing the value of remaining PEG. If you burn 100 FCT it creates 100 pFCT. You may then convert the 100 pFCT to pUSD or pBTC or any other asset at the oracle defined market price. When you convert to a new token, the old token is burned (destroyed). Any pegged token may also be burned into PEG.
 
 </p>
 </details>
@@ -126,12 +126,12 @@ Via arbitrage. For example, on an exchange, if pUSD dropped to $0.95, then it co
 </p>
 </details>
 
-### How many PNT are rewarded per block?
+### How many PEG are rewarded per block?
 
 <details><summary>View Answer (click here)</summary>
 <p>
 
-5,000 PNT to 10 different miners. The best miner receives 800, second receives 600, and the other eight receive 450. Block times are 10 minutes (the block time of the Factom Protocol which PegNet is built on top of). The reward per block is not reduced over time.
+5,000 PEG to 10 different miners. The best miner receives 800, second receives 600, and the other eight receive 450. Block times are 10 minutes (the block time of the Factom Protocol which PegNet is built on top of). The reward per block is not reduced over time.
 
 </p>
 </details>
@@ -160,7 +160,7 @@ PegNet is a mined token system, so miners do need a place to sell their tokens. 
 </p>
 </details>
 
-### I represent an exchange that would like to list PNT or other PegNet tokens. What is the process?
+### I represent an exchange that would like to list PEG or other PegNet tokens. What is the process?
 
 <details><summary>View Answer (click here)</summary>
 <p>
@@ -175,7 +175,7 @@ PegNet is not controlled by anyone and cannot pay a listing fee. If you need tec
 <details><summary>View Answer (click here)</summary>
 <p>
 
-You will be able to burn FCT to pFCT by using a special command in the PegNet command line interpreter (pncli). 100 FCT will be converted into 100 pFCT.
+You will be able to burn FCT to pFCT by using a special command in the PegNet command-line interpreter (pncli). 100 FCT will be converted into 100 pFCT.
 
 </p>
 </details>
