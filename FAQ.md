@@ -193,3 +193,23 @@ Nobody controls PegNet. It is a decentralized system built on top of the Factom 
 ### Where can I discuss PegNet with others?
 
 [Discord](https://discord.gg/V6T7mCW) and [Reddit](https://www.reddit.com/r/PegNet/)
+
+### How long do transactions (sending an asset to another address) take and how long do conversions (converting one pAsset to another pAsset) take?
+
+<details><summary>View Answer (click here)</summary>
+<p>
+
+Transactions take a maximum of 10 minutes on the network.  Conversions take at least 10 minutes but not more than 20 minutes.
+
+</p>
+</details>
+
+### If I initiate a conversion, is it priced based upon current oracle data?
+
+<details><summary>View Answer (click here)</summary>
+<p>
+
+No.  Once you initiate a conversion, the system waits until the next block and uses that price data.  That's why conversions take at least 10 minutes but not more than 20.  This avoids people taking advantage of old pricing data.
+
+</p>
+</details>
