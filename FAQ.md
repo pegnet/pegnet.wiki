@@ -59,8 +59,8 @@ The current proposed set includes:
 | ---------------- | --------------- | ---------------------- |
 | US Dollar        | Gold            | PEG (The PegNet Token) |
 | Euro             | Silver          | Bitcoin                |
-| Japanese Yen     | Platinum        | Ethereum               |
-| British Pound    | Palladium       | Dash                   |
+| Japanese Yen     |                 | Ethereum               |
+| British Pound    |                 | Dash                   |
 | Canadian Dollar  |                 | Bitcoin Cash           |
 | Swiss Franc      |                 | Binance Coin           |
 | Indian Rupee     |                 | Stellar                |
@@ -69,10 +69,10 @@ The current proposed set includes:
 | Hong Kong Dollar |                 | Zcash                  |
 | Tiawanese Dollar |                 | Decred                 |
 | Korean Won       |                 | Litecoin               |
-| Argentine Peso   |                 | Ravencoin              |
-| Brazillian Peso  |                 |                        |
+| Mexican Peso     |                 | Ravencoin              |
+| Brazillian Peso  |                 | Factom                 |
 | Phillipine Peso  |                 |                        |
-| Mexican Peso     |                 |                        |
+|                  |                 |                        |
 
 </p>
 </details>
