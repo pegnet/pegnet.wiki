@@ -1,6 +1,6 @@
 ## What is PegNet mining?
 
-The PegNet is a decentralized currency exchange. Prices are reported by the PegNet mining community and, with their help, users are able to buy and sell currencies peer-to-peer. PegNet runs on the Factom blockchain. As such, it relies on Factom Entry Credits in order to perform the mining action. It also requires access to APIs that will allow you to request real-time exchange rate data.
+PegNet is a decentralized currency exchange. Prices are reported by the PegNet mining community and, with their help, users are able to buy and sell currencies peer-to-peer. PegNet runs on the Factom blockchain. As such, it relies on Factom Entry Credits in order to perform the mining action. It also requires access to APIs that will allow you to request real-time exchange rate data.
 
 For more information, you can check out the PegNet [FAQ](https://github.com/pegnet/pegnet/wiki/FAQ).
 
