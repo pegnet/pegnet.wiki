@@ -53,6 +53,14 @@ If the machine you’re using for PegNet mining has enough power, you can use a 
 
 ## Quick Start Guide
 
+There are two options for mining PegNet: with Docker and without. 
+
+### With Docker
+
+Check out the quick and easy docker-compose installation guide: https://github.com/pegnet/pegnet-compose.
+
+### Without Docker
+
 To quickly setup factomd, you will need to:
 
 1. [Installation](./Installation) - Install `factomd`, `factom-walletd`, `factom-cli`, and `pegnet` command line applications. You will also need to sync `factomd`
