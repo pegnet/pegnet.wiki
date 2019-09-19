@@ -8,7 +8,7 @@ You should have a running factomd and factom-walletd at this point, and have the
 
 ## Configuration
 
-The default config is located here: https://github.com/pegnet/pegnet/blob/master/defaultconfig.ini
+The default config is located here: https://github.com/pegnet/pegnet/blob/master/config/defaultconfig.ini
 We can use this as a base and copy it to our local directory.
 
 - The first thing we want to change is the `ECAddress`. This is the EC address in our wallet, so you must change the ec address to the one you have funded earlier.
