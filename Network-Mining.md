@@ -24,7 +24,7 @@ I am going to assume you read the documentation on mining, and have a general un
 2. The hashing PoW
  - Given the polling data, the miner needs to repeatly hash the opr, and when the polling indicates the block is about to close, the miner should submit the best X hashes it has collected. (this is the simple algo atm)
 
-This means, for every miner you setup, you horizontally scale your polling. If you have 10 miners, that is a lot. So instead we split the miner into 2 parts. 1 part polling, and 1 part PoW.
+This means, for every miner you setup, you horizontally scale your polling. If you have 10 miners, that is a lot. So instead we split the miner into 2 parts. 1 part polling, and 1 part PoW. This allows a user with 20 machines to only run 1 polling machine, and 19 PoW machines. 
 
 # The Polling Part --> Network Coordinator
 
