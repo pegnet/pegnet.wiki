@@ -20,11 +20,7 @@ Each entry that is published as part of the mining process must contain the Orac
 
 ## Mining Awards
 
-The PegNet provides a static 5000 PEG reward with every block. This award will go to the top ten miners that survive the winnowing process described earlier. Within this group, the majority of the 5000 PEG will go to the answers that are found to be closest to the median prices.
-
-- 1st - 800 PEG
-- 2nd - 600 PEG
-- 3-10 - 450 PEG
+The PegNet provides a static 5000 PEG reward with every block. This award is distributed evenly amongst the top 25 graded OPRs.
 
 ## Hardware Requirments
 
