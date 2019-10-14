@@ -13,4 +13,4 @@
      * [Command Line Application](https://github.com/pegnet/pegnetd/wiki/cli)
      * [Developers](https://github.com/pegnet/pegnetd/wiki/Developers)
         * [API](https://github.com/pegnet/pegnetd/wiki/API)
- * [Developer Quickstart](./Developer-Quickstart)
+ * [Contributing Quickstart](./Developer-Quickstart)
