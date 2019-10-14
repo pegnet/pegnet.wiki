@@ -1,7 +1,3 @@
-## Api Docs
-  
-[Pegnet API](https://documenter.getpostman.com/view/8077847/SVSKM98Y?version=latest) on getpostman.com
-
 ## Where to ask questions or get support.
   PegNet Discord chat: https://discord.gg/V6T7mCW
 
