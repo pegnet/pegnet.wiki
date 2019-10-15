@@ -94,7 +94,7 @@ Conversion involves burning the asset you are contributing and issuing the asset
 <details><summary>View Answer (click here)</summary>
 <p>
 
-External oracles are used. In fact, that data is what the miners “mine”. Anyone that wants to mine prices for the PegNet can use their computers to mine price datThis price data collected into an Oracle Price Record (OPR). The OPRs are sorted by Proof of Work (PoW) and the highest 50 are then evaluated for agreement. The record that most agrees with the rest of the 50 records provides the prices for the current block. The top 10 OPRs in most agreement all receive rewards.
+External oracles are used. In fact, that data is what the miners “mine”. Anyone that wants to mine prices for the PegNet can use their computers to mine price data. This price data collected into an Oracle Price Record (OPR). The OPRs are sorted by Proof of Work (PoW) and the highest 50 are then evaluated for agreement. The record that most agrees with the rest of the 50 records provides the prices for the current block. The top 10 OPRs in most agreement all receive rewards.
 
 </p>
 </details>
