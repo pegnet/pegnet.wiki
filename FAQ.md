@@ -175,7 +175,14 @@ PegNet is not controlled by anyone and cannot pay a listing fee. If you need tec
 <details><summary>View Answer (click here)</summary>
 <p>
 
-You will be able to burn FCT to pFCT by using a special command in the PegNet command-line interpreter (pncli). 100 FCT will be converted into 100 pFCT.
+You can burn FCT to pFCT with the `pegnet` executable. Burning FCT -> pFCT is a one way transaction that gets you into the pegnet network. To execute a burn:
+
+```
+# pegnet burn <fct address> <fct amount>
+pegnet burn FA3EPZYqodgyEGXNMbiZKE5TS2x2J9wF8J9MvPZb52iGR78xMgCb 100
+```
+
+This will use `factom-walletd` to sign the transaction and burn 100 FCT to the burn address `EC2BURNFCT2PEGNETooo1oooo1oooo1oooo1oooo1oooo19wthin`. Your balance of FCT will be decreased by 100 FCT and your pFCT balance will increase by 100 pFCT.
 
 </p>
 </details>
