@@ -9,7 +9,8 @@ To setup a miner, we will need the following programs:
 - pegnet
   - The miner. You are here to mine right?
 
-The first 3 can be downloaded from here: https://github.com/FactomProject/distribution
+The first 3 can be downloaded from here: https://github.com/FactomProject/distribution#factom-command-line-interface-programs
+  - The download link for the EnterpriseWallet is also on this page. We want the command line interface applications farther down the page. The link above should take you right to it.
 
 The pegnet miner can be downloaded from the latest tagged release on this repository. Located here: https://github.com/pegnet/pegnet/releases
 
