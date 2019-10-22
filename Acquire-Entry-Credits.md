@@ -27,9 +27,11 @@ Once you have your EC address (mine is `EC3NtgqAqAHrP7PdVZU4jz3k4bpxunGg5Arg7wBT
 To get FCT, you must purchase them, probably through an exchange. An exchange does not allow you to convert to EC's directly, so you can use one of the various wallet solutions to store FCT and convert them to EC at your address:
 
 - [Enterprise Wallet](https://docs.factomprotocol.org/wallets/enterprise-wallet)
+  - Note this wallet can only support FCT transactions and EC buying. It will not support FCt -> pFCT conversions, or any other pegnet conversions.
 - [MyFactomWallet (browser based)](https://docs.factomprotocol.org/wallets/myfactomwallet)
   - Ledger Support
 - factom-walletd (command line app)
+  - If you intend to use pegnet for more than mining (conversions + txs), then you should use this wallet.
 - [Paper Wallet](https://docs.factomprotocol.org/wallets/paper-wallet)
 
 Through any of these options, you must withdraw FCT to an address you own, then convert those FCT to EC via a transaction. 
