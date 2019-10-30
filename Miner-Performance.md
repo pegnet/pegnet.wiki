@@ -3,7 +3,7 @@
 PegNet has a few options that will allow you to track the performance of your miner in comparison to the rest of the community. The simple way is to check the PNT balance of your FCT address in your config file.
 
 ```
-$ pegnet balance PNT FA2wKxq35SxuS6r9fprkYC8MmxNxCNLvhV92dNFF1AV6MquDZA5q
+$ pegnet balance PEG FA2wKxq35SxuS6r9fprkYC8MmxNxCNLvhV92dNFF1AV6MquDZA5q
 {"result":{"balance":5500000000000},"error":null}
 ```
 
