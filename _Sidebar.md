@@ -10,7 +10,7 @@
      * [Hardware Benchmarks](./Benchmarks)
   * [Transactions & Conversions](https://github.com/pegnet/pegnetd/wiki)
      * [Installation](https://github.com/pegnet/pegnetd/wiki/Installation)
-     * [Command Line Application](https://github.com/pegnet/pegnetd/wiki/cli)
      * [Developers](https://github.com/pegnet/pegnetd/wiki/Developers)
         * [API](https://github.com/pegnet/pegnetd/wiki/API)
+        * [CLI](https://github.com/pegnet/pegnetd/wiki/cli)
  * [Contributing Quickstart](./Developer-Quickstart)
