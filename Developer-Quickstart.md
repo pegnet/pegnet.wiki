@@ -21,7 +21,9 @@
   Ask in discord for a code review (or ping an appropriate developer with a PM) to get prompt service.
   Otherwise just open a PR & wait for comments.
 
-## Local Environment Setup
+## Local Environment Setup Quickstart
+
+This assumes you are familiar with the pegnet and factom stack. Please read the more thorough [start](https://github.com/pegnet/pegnet/wiki/Developer-Enviroment) if you are not.
 
 Factom binaries
 
