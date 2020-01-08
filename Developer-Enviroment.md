@@ -13,7 +13,7 @@ The first thing you must do is spin up a local factom network. This network will
 
 ```
 # 40 second blocks are quicker to test/work with
-factomd -network=LOCAL --blktime=40
+factomd -network=LOCAL --blktime=40 --enablenet=false
 ```
 
 ## Configure your pegnet miner
