@@ -74,3 +74,7 @@ pegnetd --log trace --testing
 ## Viola
 
 You are now running a local pegnet network. All pegnetd and factom-cli commands will use the local network and wallet. 
+
+# Hard Fork testing
+
+When pegnet undergoes a hardfork, you might want to check your apps against the change. You can see hardfork testing instructions [here](https://github.com/pegnet/pegnet/wiki/Hard-Fork-Testing)
