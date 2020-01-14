@@ -18,4 +18,3 @@
         * [Transaction Entry Content](https://github.com/pegnet/pegnetd/wiki/pegnettx)
  * [Contributing Quickstart](https://github.com/pegnet/pegnet/wiki/Developer-Quickstart)
      * [Setup Local Development Network](https://github.com/pegnet/pegnet/wiki/Developer-Enviroment)
-
